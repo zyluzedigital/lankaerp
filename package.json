@@ -13,14 +13,15 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
-    "lucide-react": "latest",
-    "next": "^15.3.0",
+    "lucide-react": "^1.91.0",
+    "next": "15.4.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "recharts": "latest"
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@cloudflare/next-on-pages": "^1.13.16",
+    "@cloudflare/workers-types": "^4.20240208.0",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
