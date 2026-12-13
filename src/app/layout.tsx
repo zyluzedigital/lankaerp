@@ -3,6 +3,8 @@ import "./globals.css";
 import { AuthProvider } from "@/context/AuthContext";
 import { StoreProvider } from "@/context/StoreContext";
 
+export const runtime = "edge";
+
 export const metadata: Metadata = {
   title: "LankaERP — Sri Lanka's #1 E-Commerce ERP & LKR Profit Tracker",
   description:
