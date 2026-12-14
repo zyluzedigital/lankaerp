@@ -4,12 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "next:build": "next build",
+    "build": "next-on-pages && node scripts/prepare-cf-assets.mjs",
+    "pages:build": "next-on-pages && node scripts/prepare-cf-assets.mjs",
     "start": "next start",
     "lint": "next lint",
-    "pages:build": "next-on-pages",
-    "preview": "npm run pages:build && wrangler pages dev",
-    "deploy": "npm run pages:build && wrangler pages deploy"
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
