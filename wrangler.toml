@@ -1,8 +1,11 @@
 name = "lankaerp"
-main = ".vercel/output/static/_worker.js/index.js"
-compatibility_date = "2025-01-01"
-compatibility_flags = ["nodejs_compat"]
+main = ".open-next/worker.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat", "global_fetch_strictly_public"]
 
 [assets]
-directory = ".vercel/output/static"
+directory = ".open-next/assets"
 binding = "ASSETS"
+
+[observability]
+enabled = true

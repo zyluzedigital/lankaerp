@@ -2,8 +2,6 @@ import React from "react";
 import Link from "next/link";
 import { TrendingUp, ArrowLeft } from "lucide-react";
 
-export const runtime = "edge";
-
 export default function NotFound() {
   return (
     <div className="min-h-screen bg-slate-50 flex items-center justify-center px-4 py-12">
